@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.secrets/
+shots/
+dist/
+*.log
+.DS_Store
+toolchain/
+build/
+*.keystore

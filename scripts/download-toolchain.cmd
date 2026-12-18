@@ -1,0 +1,9 @@
+@echo off
+cd /d C:\Users\DOIN\Documents\DeepSeek Harness\Revo\toolchain
+echo [1/3] JDK 17...
+curl -sS -L -m 1800 -o jdk17.zip "https://api.adoptium.net/v3/binary/latest/17/ga/windows/x64/jdk/hotspot/normal/eclipse?project=jdk"
+echo [2/3] build-tools 34...
+curl -sS -L -m 900 -o build-tools.zip "https://dl.google.com/android/repository/build-tools_r34-windows.zip"
+echo [3/3] platform 34...
+curl -sS -L -m 900 -o platform-34.zip "https://dl.google.com/android/repository/platform-34-ext7_r03.zip"
+echo ALL DONE

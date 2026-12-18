@@ -1,0 +1,16 @@
+{
+  // Local-only D1 configuration for testing the exact dashboard artifact.
+  "name": "revo-single-local",
+  "main": "RELEASE/0.1.0/revo-worker.js",
+  "compatibility_date": "2026-11-01",
+  "no_bundle": true,
+  "find_additional_modules": false,
+  "d1_databases": [
+    {
+      "binding": "REVO_DB",
+      "database_name": "revo-single-local",
+      "database_id": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "dev": { "port": 8797 }
+}

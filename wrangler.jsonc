@@ -1,0 +1,20 @@
+{
+  // Revo — single-user To-Do on Cloudflare Workers + Durable Objects + Static Assets
+  "name": "revo",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "run_worker_first": true,
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "REVO_STATE", "class_name": "RevoState" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["RevoState"] }
+  ]
+}

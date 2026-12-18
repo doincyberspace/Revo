@@ -1,0 +1,21 @@
+{
+  "name": "revo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "deploy": "wrangler deploy",
+    "icons": "node scripts/gen-icons.mjs",
+    "build:worker": "node scripts/build-worker.mjs",
+    "dev:single": "wrangler dev --config wrangler.single.jsonc --persist-to .wrangler/single-local",
+    "test:d1": "node test/d1-store.mjs",
+    "test:e2e": "node test/e2e.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "^1.65.1",
+    "sharp": "^0.35.5",
+    "wrangler": "^4.169.0"
+  }
+}
